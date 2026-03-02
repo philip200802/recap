@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(201, 174, 228); display: flex; align-items: center; justify-content: center; font-family: Arial, Helvetica, sans-serif; flex-direction: column;">
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>Area of Triangle</h1>
+        <input type="number" id="baseOfTriangle" style="width: 20vw; height: 3vh;" placeholder="Enter the Base">
+        <input type="number" id="heightOfTriangle" style="width: 20vw; height: 3vh;" placeholder="Enter the Height">
+        <small id="show1" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="areaOfTriangle()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show" style="display: none;"></p>
+    </div>
+        
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>Area of Square</h1>
+        <input type="number" id="lengthOfSquare" style="width: 20vw; height: 3vh;" placeholder="Enter the Length">
+        <small id="show2" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="areaOfSquare()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show3" style="display: none;"></p>
+    </div>
+
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>Area of Circle</h1>
+        <input type="number" id="radiusOfCircle" style="width: 20vw; height: 3vh;" placeholder="Enter the Radius">
+        <small id="show4" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="areaOfCircle()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show5" style="display: none;"></p>
+    </div>
+
+<div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>Area of Rhombus</h1>
+        <input type="number" id="baseOfRhombus" style="width: 20vw; height: 3vh;" placeholder="Enter the Base">
+        <input type="number" id="heightOfRhombus" style="width: 20vw; height: 3vh;" placeholder="Enter the Height">
+        <small id="show6" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="areaOfRhombus()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show7" style="display: none;"></p>
+    </div>
+
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>Area of Trapezium</h1>
+        <input type="number" id="firstDiagonal" style="width: 20vw; height: 3vh;" placeholder="Enter the First Diagonal">
+        <input type="number" id="secondDiagonal" style="width: 20vw; height: 3vh;" placeholder="Enter the Second Diagonal">
+        <input type="number" id="heightOfTrapezium" style="width: 20vw; height: 3vh;" placeholder="Enter the Height">
+        <small id="show8" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="areaOfTrapezium()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show9" style="display: none;"></p>
+    </div>
+
+    
+<div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>Area of Parallelogram</h1>
+        <input type="number" id="baseOfParallelogram" style="width: 20vw; height: 3vh;" placeholder="Enter the Base">
+        <input type="number" id="heightOfParallelogram" style="width: 20vw; height: 3vh;" placeholder="Enter the Height">
+        <small id="show10" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="areaOfParallelogram()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show11" style="display: none;"></p>
+    </div>
+
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 10px;  align-items: center; margin-top: 2rem; background-color: white; width: 35vw; padding: 2rem 0.2rem; border-radius: 2rem;">
+            <h1>BMI</h1>
+        <input type="number" id="weightOfBmi" style="width: 20vw; height: 3vh;" placeholder="Enter your Weight">
+        <input type="number" id="heightOfBmi" style="width: 20vw; height: 3vh;" placeholder="Enter your Height">
+        <small id="show12" style="color: red; display: none;">Invalid Credentials!</small>
+        <button onclick="bmi()" style="width: 5vw; height: 4vh; background-color: purple;  color: white; text-align: center; border: none; border-radius: 20px;">Calculate</button>
+        <p id="show13" style="display: none;"></p>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
